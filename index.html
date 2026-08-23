@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StayNest - Find Your Perfect Rental Stay</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header Navigation -->
+  <header role="banner" class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Tide & Haven">
+        <span class="logo-icon">⚓</span> Tide & Haven
+      </a>
+      <nav role="navigation" aria-label="Main Navigation" class="main-nav">
+        <ul>
+          <li><a href="index.html" aria-current="page" class="active">Home</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="wishlist-icon-btn" aria-label="Wishlist">♡</button>
+        <a href="contact.html" class="btn btn-primary">List Your Property</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section with Floating Search Bar -->
+    <section class="hero-container">
+      <div class="hero-content">
+        <span class="badge">☆ Comfortable Stays. Memorable Experiences.</span>
+        <h1>Find Your Perfect<br><span class="highlight-text">Rental Stay</span></h1>
+        <p>Explore handpicked rental homes, apartments, and vacation properties. Book with ease and enjoy a comfortable stay anywhere.</p>
+        <div class="hero-actions">
+          <a href="properties.html" class="btn btn-primary btn-search-icon">🔍 Explore Properties</a>
+          <a href="how-it-works.html" class="btn btn-play-link">▶ How It Works</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <img src="https://i.postimg.cc/jj5HX26j/Hotel-outside.jpg" alt="Modern villa living room overlooking ocean" class="hero-img">
+      </div>
+
+      <!-- Floating Horizontal Search Bar -->
+      <form class="hero-search-bar" role="search" aria-label="Property Search">
+        <div class="search-field">
+          <span class="field-icon">📍</span>
+          <div class="field-text">
+            <label for="location">Location</label>
+            <input type="text" id="location" placeholder="Where are you going?" required>
+          </div>
+          <span class="dropdown-arrow">∨</span>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="search-field">
+          <span class="field-icon">📅</span>
+          <div class="field-text">
+            <label for="check-in">Check In</label>
+            <input type="text" id="check-in" placeholder="Select date" onfocus="(this.type='date')">
+          </div>
+          <span class="dropdown-arrow">∨</span>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="search-field">
+          <span class="field-icon">📅</span>
+          <div class="field-text">
+            <label for="check-out">Check Out</label>
+            <input type="text" id="check-out" placeholder="Select date" onfocus="(this.type='date')">
+          </div>
+          <span class="dropdown-arrow">∨</span>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="search-field">
+          <span class="field-icon">👤</span>
+          <div class="field-text">
+            <label for="guests">Guests</label>
+            <input type="text" id="guests" placeholder="Add guests">
+          </div>
+          <span class="dropdown-arrow">∨</span>
+        </div>
+
+        <button type="submit" class="btn-search-submit">Search Properties →</button>
+      </form>
+    </section>
+
+    <!-- Bottom Horizontal Features Bar -->
+    <section aria-labelledby="features-heading" class="features-bar-container">
+      <h2 id="features-heading" class="sr-only">Why Book With StayNest?</h2>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon-circle">🏠</div>
+          <div>
+            <h3>Wide Selection</h3>
+            <p>Choose from a wide range of verified rental properties.</p>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon-circle">🛡️</div>
+          <div>
+            <h3>Safe & Secure</h3>
+            <p>Secure booking process and verified property owners.</p>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon-circle">🎧</div>
+          <div>
+            <h3>24/7 Support</h3>
+            <p>We're here to help you anytime, anywhere.</p>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon-circle">%</div>
+          <div>
+            <h3>Best Price Guarantee</h3>
+            <p>Get the best deals and enjoy great value for your stay.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo" class="site-footer">
+    <p>&copy; 2026 Tide & Haven. Fully Accessible & Responsive Design.</p>
+  </footer>
+</body>
+</html>

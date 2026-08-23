@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Rental Properties - Tide & Haven</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header class="navbar">
+    <div class="logo">
+      <span class="logo-icon">⊞</span> Tide & Haven
+    </div>
+    <nav class="nav-links">
+  <a href="index.html">Home</a>
+  <a href="properties.html" class="active">Properties</a>
+  <a href="about.html">About Us</a>
+  <a href="how-it-works.html">How It Works</a>
+  <a href="faq.html">FAQ</a>
+  <a href="contact.html">Contact</a>
+</nav>
+    <div class="nav-actions">
+      <button class="icon-btn">♡</button>
+      <button class="btn-primary">List Your Property</button>
+    </div>
+  </header>
+
+  <!-- Page Title Header -->
+  <section class="page-title-section">
+    <div>
+      <h1>Explore Rental Properties</h1>
+      <p>Find the perfect place to stay from our handpicked rental homes.</p>
+    </div>
+    <div class="sort-dropdown">
+      <label for="sort">Sort by:</label>
+      <select id="sort">
+        <option>Most Popular</option>
+        <option>Price: Low to High</option>
+        <option>Price: High to Low</option>
+      </select>
+    </div>
+  </section>
+
+  <!-- Main Content Area: Sidebar + Grid -->
+  <main class="properties-layout">
+    
+    <!-- Filter Sidebar -->
+    <aside class="filter-sidebar">
+      <h3>Filter Your Search</h3>
+      
+      <div class="filter-group">
+        <label>Location</label>
+        <input type="text" placeholder="Search location...">
+      </div>
+
+      <div class="filter-group">
+        <label>Check In - Check Out</label>
+        <input type="text" placeholder="Select dates">
+      </div>
+
+      <div class="filter-group">
+        <label>Guests</label>
+        <select><option>Add guests</option></select>
+      </div>
+
+     <div class="filter-group">
+  <label>Price Range</label>
+  <input type="range" min="20" max="500" value="500">
+  <div class="price-limits">
+    <span>$20 to </span>
+    <span>$500+</span>
+  </div>
+</div>
+
+      <div class="filter-group">
+  <label class="filter-title">Property Type</label>
+  
+  <label class="checkbox-label">
+    <input type="checkbox" name="propertyType" value="apartment">
+    <span>Apartment</span>
+  </label>
+
+  <label class="checkbox-label">
+    <input type="checkbox" name="propertyType" value="house">
+    <span>House</span>
+  </label>
+
+  <label class="checkbox-label">
+    <input type="checkbox" name="propertyType" value="villa">
+    <span>Villa</span>
+  </label>
+
+  <label class="checkbox-label">
+    <input type="checkbox" name="propertyType" value="studio">
+    <span>Studio</span>
+  </label>
+
+  <label class="checkbox-label">
+    <input type="checkbox" name="propertyType" value="cabin">
+    <span>Cabin</span>
+  </label>
+</div>
+
+      <button class="btn-apply-filters">Apply Filters</button>
+      <button class="btn-clear-filters">Clear All</button>
+    </aside>
+
+    <!-- Main Results Section -->
+    <section class="results-container">
+      <div class="results-header">
+        <span>128 Properties found</span>
+        <div class="view-toggle">
+          <button class="active">Grid View</button>
+          <button>Map View</button>
+        </div>
+      </div>
+
+      <!-- 4x2 Property Card Grid -->
+<div class="property-grid">
+  
+  <!-- Card 1 -->
+  <article class="property-card">
+    <div class="card-image-container">
+      <span class="badge badge-popular">Popular</span>
+      <button class="wishlist-btn">♡</button>
+      <img src="https://i.postimg.cc/bvJxTr0G/Hotel-Room.jpg" alt="Modern Apartment in Downtown">
+    </div>
+    <div class="card-body">
+      <h3>Modern Apartment in Downtown</h3>
+      <p class="location">Anywhere, USA</p>
+      <div class="specs"><span>2 Beds</span> • <span>2 Baths</span> • <span>4 Guests</span> • <span>850 sq.ft</span></div>
+      <div class="card-footer">
+        <span class="price">$55 <span>/ night</span></span>
+        <span class="rating">★ 4.8</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Card 2 -->
+  <article class="property-card">
+    <div class="card-image-container">
+      <span class="badge badge-new">New</span>
+      <button class="wishlist-btn">♡</button>
+      <img src="https://i.postimg.cc/bvJxTr0G/Hotel-Room.jpg" alt="Luxury Villa with Pool">
+    </div>
+    <div class="card-body">
+      <h3>Luxury Villa with Pool</h3>
+      <p class="location">Anywhere, USA</p>
+      <div class="specs"><span>3 Beds</span> • <span>3 Baths</span> • <span>6 Guests</span> • <span>1200 sq.ft</span></div>
+      <div class="card-footer">
+        <span class="price">$145 <span>/ night</span></span>
+        <span class="rating">★ 4.9</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Card 3 -->
+  <article class="property-card">
+    <div class="card-image-container">
+      <span class="badge badge-trending">Trending</span>
+      <button class="wishlist-btn">♡</button>
+      <img src="https://i.postimg.cc/bvJxTr0G/Hotel-Room.jpg" alt="Cozy Cabin in the Woods">
+    </div>
+    <div class="card-body">
+      <h3>Cozy Cabin in the Woods</h3>
+      <p class="location">Anywhere, USA</p>
+      <div class="specs"><span>1 Bed</span> • <span>1 Bath</span> • <span>2 Guests</span> • <span>600 sq.ft</span></div>
+      <div class="card-footer">
+        <span class="price">$82 <span>/ night</span></span>
+        <span class="rating">★ 4.7</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Card 4 -->
+  <article class="property-card">
+    <div class="card-image-container">
+      <span class="badge badge-popular">Popular</span>
+      <button class="wishlist-btn">♡</button>
+      <img src="https://i.postimg.cc/bvJxTr0G/Hotel-Room.jpg" alt="Sea View Apartment">
+    </div>
+    <div class="card-body">
+      <h3>Sea View Apartment</h3>
+      <p class="location">Anywhere, USA</p>
+      <div class="specs"><span>2 Beds</span> • <span>2 Baths</span> • <span>4 Guests</span> • <span>900 sq.ft</span></div>
+      <div class="card-footer">
+        <span class="price">$90 <span>/ night</span></span>
+        <span class="rating">★ 4.8</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Card 5 -->
+  <article class="property-card">
+    <div class="card-image-container">
+      <span class="badge badge-new">New</span>
+      <button class="wishlist-btn">♡</button>
+      <img src="https://i.postimg.cc/bvJxTr0G/Hotel-Room.jpg" alt="Stylish Studio Apartment">
+    </div>
+    <div class="card-body">
+      <h3>Stylish Studio Apartment</h3>
+      <p class="location">Anywhere, USA</p>
+      <div class="specs"><span>1 Bed</span> • <span>1 Bath</span> • <span>2 Guests</span> • <span>450 sq.ft</span></div>
+      <div class="card-footer">
+        <span class="price">$28 <span>/ night</span></span>
+        <span class="rating">★ 4.5</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Card 6 -->
+  <article class="property-card">
+    <div class="card-image-container">
+      <span class="badge badge-popular">Popular</span>
+      <button class="wishlist-btn">♡</button>
+      <img src="https://i.postimg.cc/bvJxTr0G/Hotel-Room.jpg" alt="Spacious Family House">
+    </div>
+    <div class="card-body">
+      <h3>Spacious Family House</h3>
+      <p class="location">Anywhere, USA</p>
+      <div class="specs"><span>3 Beds</span> • <span>2 Baths</span> • <span>6 Guests</span> • <span>1100 sq.ft</span></div>
+      <div class="card-footer">
+        <span class="price">$70 <span>/ night</span></span>
+        <span class="rating">★ 4.7</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Card 7 -->
+  <article class="property-card">
+    <div class="card-image-container">
+      <span class="badge badge-trending">Trending</span>
+      <button class="wishlist-btn">♡</button>
+      <img src="https://i.postimg.cc/bvJxTr0G/Hotel-Room.jpg" alt="Mountain View Cottage">
+    </div>
+    <div class="card-body">
+      <h3>Mountain View Cottage</h3>
+      <p class="location">Anywhere, USA</p>
+      <div class="specs"><span>2 Beds</span> • <span>2 Baths</span> • <span>4 Guests</span> • <span>750 sq.ft</span></div>
+      <div class="card-footer">
+        <span class="price">$63 <span>/ night</span></span>
+        <span class="rating">★ 4.6</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Card 8 -->
+  <article class="property-card">
+    <div class="card-image-container">
+      <span class="badge badge-new">New</span>
+      <button class="wishlist-btn">♡</button>
+      <img src="https://i.postimg.cc/bvJxTr0G/Hotel-Room.jpg" alt="Premium City Apartment">
+    </div>
+    <div class="card-body">
+      <h3>Premium City Apartment</h3>
+      <p class="location">Anywhere, USA</p>
+      <div class="specs"><span>2 Beds</span> • <span>2 Baths</span> • <span>4 Guests</span> • <span>950 sq.ft</span></div>
+      <div class="card-footer">
+        <span class="price">$78 <span>/ night</span></span>
+        <span class="rating">★ 4.8</span>
+      </div>
+    </div>
+  </article>
+
+</div>
+
+<!-- Pagination Footer -->
+<div class="pagination-wrapper">
+  <span>Showing 1-8 of 128 properties</span>
+  <div class="pagination">
+    <button class="prev">&lt;</button>
+    <button class="active">1</button>
+    <button>2</button>
+    <button>3</button>
+    <span>...</span>
+    <button>16</button>
+    <button class="next">&gt;</button>
+  </div>
+</div>
+</section>
+
+</main>
+
+<!-- Bottom Features Strip -->
+<section class="features-bar">
+  <div class="feature-item">
+    <div class="feature-icon">✓</div>
+    <div>
+      <h4>Verified Properties</h4>
+      <p>All properties are verified for quality and safety.</p>
+    </div>
+  </div>
+  <div class="feature-item">
+    <div class="feature-icon">📅</div>
+    <div>
+      <h4>Easy Booking</h4>
+      <p>Book your stay in minutes with a simple process.</p>
+    </div>
+  </div>
+  <div class="feature-item">
+    <div class="feature-icon">🎧</div>
+    <div>
+      <h4>24/7 Support</h4>
+      <p>Our support team is available anytime you need help.</p>
+    </div>
+  </div>
+  <div class="feature-item">
+    <div class="feature-icon">🔒</div>
+    <div>
+      <h4>Secure Payments</h4>
+      <p>Your payments are safe with end-to-end encryption.</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
