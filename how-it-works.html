@@ -1,58 +1,71 @@
-<<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How It Works - StayNest</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
-
-  <header role="banner" class="site-header">
-    <div class="nav-container">
-      <a href="index.html" class="logo">⚓ Tide & Haven</a>
-      <nav class="main-nav">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="properties.html">Properties</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="how-it-works.html" aria-current="page">How It Works</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-      <div class="nav-actions">
-        <a href="contact.html" class="btn btn-primary">List Your Property</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore sample vacation rentals and preview a stay with Tide &amp; Haven."
+    />
+    <title>How it works | Tide &amp; Haven</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="index.html" class="brand"
+          ><span class="brand-mark" aria-hidden="true">≈</span> Tide &amp; Haven</a
+        >
+        <button
+          type="button"
+          class="button button-secondary menu-toggle"
+          aria-controls="navigation"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="navigation" class="nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="about.html">About</a>
+          <a href="how-it-works.html" aria-current="page">How it works</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
       </div>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <h1>Simple Steps to Your Perfect Stay</h1>
-
-    <div class="grid-4">
-      <article class="card">
-        <h2>1. Search & Explore</h2>
-        <p>Filter through verified property listings based on location and budget.</p>
-      </article>
-      <article class="card">
-        <h2>2. Choose Your Stay</h2>
-        <p>View photos, accessible amenities, transparent pricing, and reviews.</p>
-      </article>
-      <article class="card">
-        <h2>3. Book & Pay</h2>
-        <p>Enter your details and pay through secure, encrypted checkout.</p>
-      </article>
-      <article class="card">
-        <h2>4. Relax & Enjoy</h2>
-        <p>Get instant confirmation details and prepare for your stay.</p>
-      </article>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <p>&copy; 2026 Tide & Haven. Fully Accessible & Responsive Design.</p>
-  </footer>
-</body>
+    </header>
+    <main id="main-content" class="wrap page" tabindex="-1">
+      <header class="page-heading">
+        <h1>How booking works</h1>
+        <p>Follow the demo from your first search through a sample confirmation.</p>
+      </header>
+      <div class="info-grid">
+        <section class="panel">
+          <h2>1. Find a stay</h2>
+          <p>Enter a destination or use filters to narrow the catalog.</p>
+        </section>
+        <section class="panel">
+          <h2>2. Plan your visit</h2>
+          <p>Open a property and select check-in, check-out, and guest count.</p>
+        </section>
+        <section class="panel">
+          <h2>3. Review the total</h2>
+          <p>See how the nightly rate and sample fees add up, then finish the demo.</p>
+        </section>
+      </div>
+      <div class="section actions"><a class="button" href="properties.html">Explore stays</a></div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Tide &amp; Haven · Vacation rental demo</p>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
 </html>

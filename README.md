@@ -1,37 +1,36 @@
-# 🌊 Tide & Haven
+# Tide & Haven
 
-A modern, accessible, and fully responsive web platform for discovering and booking vacation rentals. Built with clean HTML5, modern CSS flexbox/grid layouts, and styled with a vibrant coastal theme (**Sunset Riviera** palette).
+Tide & Haven is a responsive vacation-rental demo built with HTML, CSS, and browser JavaScript. Visitors can search sample properties, filter and sort results, save stays in their browser, and calculate a sample booking estimate. The contact and checkout flows run locally in the browser. The site has no live availability, reservation, email, or payment service.
 
----
+## Run locally
 
-## 🚀 Features
+Serve the repository over HTTP so the browser can load its JavaScript modules.
 
-* **Hero & Search Layout:** Dynamic, responsive header with a floating multi-parameter property search bar.
-* **Property Grid:** Itemized cards with high-res thumbnails, badges (*Popular*, *New*, *Trending*), specification breakdown (beds, baths, guests, sq ft), and nightly pricing in USD.
-* **Interactive Filters:** Compact filter sidebar featuring location search, date pickers, price range sliders ($20 - $500+), and properly aligned property-type checkboxes.
-* **Streamlined Checkout Flow:** Multi-step booking review with itemized pricing, service fees, and automated total calculation displays.
-* **Accessible FAQ Section:** Fully keyboard-navigable and screen-reader-friendly accordion using HTML native `<details>` and `<summary>` components.
-* **Custom Branding & Theme:** Features a lightweight SVG logo icon, custom theme variables, and an accessible skip-link for quick keyboard navigation.
+```sh
+python -m http.server 8000
+```
 
----
+Open [localhost:8000](http://localhost:8000) in a browser. There are no dependencies or build steps.
 
-## 📁 Project Structure
+## Project files
 
-```text
-├── index.html              # Main homepage & hero search
-├── properties.html         # Property listing grid with filter sidebar
-├── faq.html                # Frequently Asked Questions accordion
-├── checkout-step1.html     # Guest and date selection
-├── checkout-step3.html     # Review booking & pricing breakdown
-├── checkout-step4.html     # Payment confirmation
-├── styles.css              # Global styles, layout systems, and themes
-└── README.md               # Project documentation
+- `index.html`, `properties.html`, and `property-detail.html` cover discovery and property details.
+- `checkout-step1.html`, `checkout-step3.html`, and `checkout-step4.html` use the existing URLs for stay details, review, and demo confirmation.
+- `catalog.js` contains the sample properties and nightly rates.
+- `app.js` handles navigation, filtering, saved stays, and the demo forms.
+- `styles.css` contains the shared coastal palette, layout, and controls.
 
-🎨 Design Palette Token Hex / Value Description Primary Accent#DB2777Brand highlight & call-to-action buttons Teal Accent#0D9488Secondary buttons & interactive elements Dark Blue#0C4A6EMain headings & primary text Sky Blue#7DD3FC / #F0F9FFBorders & card background tint
+## Photography
 
-⚙️ Quick Start Clone the repository: Bash git clone [https://github.com/your-username/tide-and-haven.git](https://github.com/your-username/tide-and-haven.git)
-Open in browser: Open index.html directly in your web browser or use a live server extension (e.g., Live Server for VS Code).
+The photos illustrate property types in the sample catalog. They are from Unsplash and are served locally as WebP files.
 
-♿ Accessibility Considerations Keyboard Navigation: Includes a hidden .skip-link focused at the top of the DOM for screen reader and keyboard accessibility.
- Form Alignment: Labels explicitly encapsulate checkbox controls and form fields to maximize clickable hit areas and standard screen reader association.
-© 2026 Tide & Haven. Fully Accessible & Responsive Design.
+| File                  | Source                                                                      |
+| --------------------- | --------------------------------------------------------------------------- |
+| `assets/villa.webp`   | [Villa](https://images.unsplash.com/photo-1613490493576-7fde63acd811)       |
+| `assets/city.webp`    | [Apartment](https://images.unsplash.com/photo-1600210492486-724fe5c67fb0)   |
+| `assets/cabin.webp`   | [Cabin](https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8)       |
+| `assets/sea.webp`     | [Living room](https://images.unsplash.com/photo-1600607687939-ce8a6c25118c) |
+| `assets/studio.webp`  | [Studio](https://images.unsplash.com/photo-1522708323590-d24dbb6b0267)      |
+| `assets/house.webp`   | [House](https://images.unsplash.com/photo-1564013799919-ab600027ffc6)       |
+| `assets/cottage.webp` | [Cottage](https://images.unsplash.com/photo-1518780664697-55e3ad937233)     |
+| `assets/premium.webp` | [Bedroom](https://images.unsplash.com/photo-1505693416388-ac5ce068fe85)     |

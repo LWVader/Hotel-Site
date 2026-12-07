@@ -1,56 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Frequently Asked Questions - StayNest</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
-
-  <header role="banner" class="site-header">
-    <div class="nav-container">
-      <a href="index.html" class="logo">⚓ Tide & Haven</a>
-      <nav class="main-nav">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="properties.html">Properties</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="how-it-works.html">How It Works</a></li>
-          <li><a href="faq.html" aria-current="page">FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-      <div class="nav-actions">
-        <a href="contact.html" class="btn btn-primary">List Your Property</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore sample vacation rentals and preview a stay with Tide &amp; Haven."
+    />
+    <title>Frequently asked questions | Tide &amp; Haven</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="index.html" class="brand"
+          ><span class="brand-mark" aria-hidden="true">≈</span> Tide &amp; Haven</a
+        >
+        <button
+          type="button"
+          class="button button-secondary menu-toggle"
+          aria-controls="navigation"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="navigation" class="nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="about.html">About</a>
+          <a href="how-it-works.html">How it works</a>
+          <a href="faq.html" aria-current="page">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
       </div>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <h1>Frequently Asked Questions</h1>
-    
-    <div class="faq-container" style="margin-top: 1.5rem;">
-      <details open>
-        <summary>How do I make a booking?</summary>
-        <p style="margin-top: 0.5rem;">Simply search for your destination on the home or properties page, select dates, choose your favorite home, and proceed through checkout.</p>
-      </details>
-
-      <details>
-        <summary>What payment methods do you accept?</summary>
-        <p style="margin-top: 0.5rem;">We accept major credit cards, debit cards, UPI, and digital wallet payment options.</p>
-      </details>
-
-      <details>
-        <summary>Can I modify or cancel my booking?</summary>
-        <p style="margin-top: 0.5rem;">Yes, free cancellations are available on select properties up to 7 days prior to check-in.</p>
-      </details>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <p>&copy; 2026 Tide & Haven. Fully Accessible & Responsive Design.</p>
-  </footer>
-</body>
+    </header>
+    <main id="main-content" class="wrap page page-narrow" tabindex="-1">
+      <header class="page-heading">
+        <h1>Frequently asked questions</h1>
+        <p>Answers about searching, saving, and previewing a stay.</p>
+      </header>
+      <section class="panel faq" aria-label="Questions and answers">
+        <details>
+          <summary>How do I preview a booking?</summary>
+          <p>
+            Open a property, choose dates and guests, and select Review stay to see the estimate.
+          </p>
+        </details>
+        <details>
+          <summary>Will I be charged or receive a reservation?</summary>
+          <p>
+            The site is a demo. It does not take payments, reserve properties, or send confirmation
+            emails.
+          </p>
+        </details>
+        <details>
+          <summary>Where are my saved stays stored?</summary>
+          <p>
+            Saved stays are stored in this browser. Use the Saved stays button on the Properties
+            page to see them.
+          </p>
+        </details>
+        <details>
+          <summary>Do search dates check availability?</summary>
+          <p>
+            Dates carry through to the sample booking and estimate. The catalog does not use a live
+            availability calendar.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Tide &amp; Haven · Vacation rental demo</p>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
 </html>
