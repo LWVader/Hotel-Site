@@ -1,57 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us - StayNest</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
-
-  <header role="banner" class="site-header">
-    <div class="nav-container">
-      <a href="index.html" class="logo">⚓ Tide & Haven</a>
-      <nav class="main-nav">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="properties.html">Properties</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="how-it-works.html">How It Works</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contact.html" aria-current="page">Contact</a></li>
-        </ul>
-      </nav>
-      <div class="nav-actions">
-        <a href="contact.html" class="btn btn-primary">List Your Property</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore sample vacation rentals and preview a stay with Tide &amp; Haven."
+    />
+    <title>Contact | Tide &amp; Haven</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="index.html" class="brand"
+          ><span class="brand-mark" aria-hidden="true">≈</span> Tide &amp; Haven</a
+        >
+        <button
+          type="button"
+          class="button button-secondary menu-toggle"
+          aria-controls="navigation"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="navigation" class="nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="about.html">About</a>
+          <a href="how-it-works.html">How it works</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
       </div>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <h1>We'd Love to Hear From You</h1>
-    
-    <div class="card" style="margin-top: 1.5rem;">
-      <form aria-label="Contact form">
-        <div class="form-group">
-          <label for="full-name">Full Name</label>
-          <input type="text" id="full-name" required>
-        </div>
-        <div class="form-group">
-          <label for="email-address">Email Address</label>
-          <input type="email" id="email-address" required>
-        </div>
-        <div class="form-group">
-          <label for="user-message">Your Message</label>
-          <textarea id="user-message" rows="5" required></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary">Send Message</button>
-      </form>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <p>&copy; 2026 Tide & Haven. Fully Accessible & Responsive Design.</p>
-  </footer>
-</body>
+    </header>
+    <main id="main-content" class="wrap page page-narrow" tabindex="-1">
+      <header class="page-heading">
+        <h1>Contact Tide &amp; Haven</h1>
+        <p>Preview a message for a property inquiry or a question about the site.</p>
+      </header>
+      <section class="panel" aria-label="Contact form">
+        <form class="stack" data-contact-form>
+          <p class="notice" id="contact-note">
+            Demo form. Messages stay on this page and are never sent. Use sample information.
+          </p>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Full name</label
+              ><input class="control" id="name" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email address</label
+              ><input class="control" id="email" type="email" autocomplete="email" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Message</label
+            ><textarea class="control" id="message" rows="5" required></textarea>
+          </div>
+          <div class="actions">
+            <button class="button" type="submit" aria-describedby="contact-note" disabled>
+              Preview message
+            </button>
+          </div>
+          <p data-contact-status role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Tide &amp; Haven · Vacation rental demo</p>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
 </html>

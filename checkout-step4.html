@@ -1,55 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Booking Confirmed - StayNest</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
-
-  <header role="banner" class="site-header">
-    <div class="nav-container">
-      <a href="index.html" class="logo">⚓ Tide & Haven</a>
-      <nav class="main-nav">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="properties.html" aria-current="page">Properties</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="how-it-works.html">How It Works</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <ol class="checkout-steps" aria-label="Booking steps">
-      <li>1. Select Dates</li>
-      <li>2. Guest Details</li>
-      <li>3. Review & Pay</li>
-      <li aria-current="step">4. Confirmation</li>
-    </ol>
-
-    <div class="card" role="status" aria-live="polite">
-      <h1>Booking Confirmed!</h1>
-      <p>Thank you for booking with StayNest. Your confirmation details are listed below.</p>
-
-      <div style="background: var(--primary-light); padding: 1rem; margin: 1rem 0; border-radius: var(--radius);">
-        <p>Booking Reference: <strong>SNH82651073</strong></p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore sample vacation rentals and preview a stay with Tide &amp; Haven."
+    />
+    <title>Demo confirmation | Tide &amp; Haven</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="index.html" class="brand"
+          ><span class="brand-mark" aria-hidden="true">≈</span> Tide &amp; Haven</a
+        >
+        <button
+          type="button"
+          class="button button-secondary menu-toggle"
+          aria-controls="navigation"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="navigation" class="nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="about.html">About</a>
+          <a href="how-it-works.html">How it works</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
       </div>
-
-      <div style="display: flex; gap: 1rem;">
-        <a href="properties.html" class="btn btn-primary">Browse More Properties</a>
-        <a href="index.html" class="btn btn-secondary">Return to Home</a>
+    </header>
+    <main id="main-content" class="wrap page page-narrow" tabindex="-1">
+      <ol class="steps" aria-label="Booking steps">
+        <li>Stay details</li>
+        <li>Review</li>
+        <li aria-current="step">Confirmation</li>
+      </ol>
+      <header class="page-heading">
+        <h1>Demo confirmation</h1>
+        <p>This is the final step of the sample booking flow.</p>
+      </header>
+      <section class="panel stack" data-confirmation hidden aria-label="Completed demo"></section>
+      <p class="notice" data-booking-empty>
+        Complete the stay details to preview confirmation.
+        <a href="checkout-step1.html" data-start-booking>Go to stay details</a>.
+      </p>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Tide &amp; Haven · Vacation rental demo</p>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
       </div>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <p>&copy; 2026 Tide & Haven. Fully Accessible & Responsive Design.</p>
-  </footer>
-</body>
+    </footer>
+  </body>
 </html>

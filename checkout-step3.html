@@ -1,55 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Checkout Step 3 - Tide & Haven</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
-
-  <header role="banner" class="site-header">
-    <div class="nav-container">
-      <a href="index.html" class="logo">⚓ Tide & Haven</a>
-      <nav class="main-nav">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="properties.html" aria-current="page">Properties</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="how-it-works.html">How It Works</a></li>
-          <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <ol class="checkout-steps" aria-label="Booking steps">
-      <li>1. Select Dates</li>
-      <li>2. Guest Details</li>
-      <li aria-current="step">3. Review & Pay</li>
-      <li>4. Confirmation</li>
-    </ol>
-
-   <div class="card">
-  <h1>3. Review Your Booking</h1>
-  <p style="margin-bottom: 1rem;">Property: <strong>Luxury Villa with Pool</strong></p>
-  
-  <p>Nights: 8 Nights</p>
-  <p>Base Fee: $1,160</p>
-  <p>Cleaning Fee: $25</p>
-  <p>Service Fee: $20</p>
-  <p style="font-size: 1.25rem; font-weight: bold; margin: 1rem 0;">Total Amount: $1,205</p>
-
-  <a href="checkout-step4.html" class="btn btn-primary">Confirm &amp; Pay $1,205</a>
-  <a href="checkout-step1.html" class="btn btn-secondary">Back to Dates</a>
-</div>
-  </main>
-
-  <footer class="site-footer">
-    <p>&copy; 2026 Tide & Haven. Fully Accessible & Responsive Design.</p>
-  </footer>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Explore sample vacation rentals and preview a stay with Tide &amp; Haven."
+    />
+    <title>Review stay | Tide &amp; Haven</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="index.html" class="brand"
+          ><span class="brand-mark" aria-hidden="true">≈</span> Tide &amp; Haven</a
+        >
+        <button
+          type="button"
+          class="button button-secondary menu-toggle"
+          aria-controls="navigation"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <nav id="navigation" class="nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="about.html">About</a>
+          <a href="how-it-works.html">How it works</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content" class="wrap page page-narrow" tabindex="-1">
+      <ol class="steps" aria-label="Booking steps">
+        <li>Stay details</li>
+        <li aria-current="step">Review</li>
+        <li>Confirmation</li>
+      </ol>
+      <header class="page-heading">
+        <h1>Review your stay</h1>
+        <p>Check your dates, guest count, and itemized estimate.</p>
+      </header>
+      <section class="panel stack" data-review hidden aria-label="Stay estimate"></section>
+      <p class="notice" data-booking-empty>
+        Choose your dates to see an estimate.
+        <a href="checkout-step1.html" data-start-booking>Go to stay details</a>.
+      </p>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Tide &amp; Haven · Vacation rental demo</p>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
 </html>
